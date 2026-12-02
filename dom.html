@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>DOM (Document Object Model)</title>
+</head>
+<body>
+  <p>YouTube Subscribe Button</p>
+  <button onclick="subscribe()" class="js-btn">Subscribe</button>
+  <p>Amazone Shipping Calculator</p>
+  <p>Order under 100 = +10 shipping</p>
+  <p>order over 100 = FREE shipping</p>
+  <input placeholder="Cost of order" class="js-input" onkeydown="runEvent(event)"/>
+  <button onclick="calculate()">Calculate</button>
+  <p class="js-resultCost"></p>
+  <p>Rock Paper Scissor</p>
+  <a href="localStorage.html">Click here</a>
+</body>
+<script>
+  function subscribe(){
+    const subElement = document.querySelector(".js-btn");
+    if(subElement.innerHTML==='Subscribe'){
+      subElement.innerHTML='Sucbscribed';
+    }else{
+      subElement.innerHTML='subscribe';
+    }
+  }
+  function calculate(){
+    const inputEle = document.querySelector(".js-input");
+    let cost = Number(inputEle.value);
+    if(cost<100){
+      cost+=10;
+    }
+    document.querySelector(".js-resultCost").innerHTML=`${cost}/-`
+  }
+  function runEvent(event){
+    if(event.key==="Enter"){
+      calculate();
+    }
+  }
+</script>
+</html>

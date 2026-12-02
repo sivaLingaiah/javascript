@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>ROCK PAPER SCISSOR USING FUNCTIONS</title>
+  <style>
+    .btn{
+      background-color: blue;
+      color: white;
+      font-size: 20px;
+      font-weight: 700;
+      border-radius: 7px;
+      padding: 20px 40px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Rock Paper Scissor Using Functions</h1>
+  <button onclick="playGame('Rock')" class="btn">Rock</button>
+  <button onclick="playGame('Paper')" class="btn">Paper</button>
+  <button onclick="playGame('Scissor')" class="btn">Scissor</button>
+
+  <script>
+    function playGame(playerMove){
+      const computerGuess = pickComputerMove();
+      let result = '';
+      if(playerMove==='Rock'){
+        if(computerGuess==='Rock'){
+            result = 'Tie';
+        }else if(computerGuess==='Paper'){
+        result = 'Loss';
+      }else if(computerGuess === 'Scissor'){
+        result='Win';
+      }
+    }else if(playerMove==='Paper'){
+        if(computerGuess==='Rock'){
+            result = 'Win';
+        }else if(computerGuess==='Paper'){
+        result = 'Tie';
+      }else if(computerGuess === 'Scissor'){
+        result='Loss';
+      }
+    }else if(playerMove==='Scissor'){
+        if(computerGuess==='Rock'){
+            result = 'Loss';
+        }else if(computerGuess==='Paper'){
+        result = 'Win';
+      }else if(computerGuess === 'Scissor'){
+        result='Tie';
+      }
+    }
+      alert(`You picked ${playerMove}.Computer picked ${computerGuess}.You ${result}`);
+    }
+    function pickComputerMove(){
+      let computerGuess = Math.random();
+      if(computerGuess>=0 && computerGuess <1/3){
+        computerGuess = 'Rock';
+      }else if(computerGuess >=1/3 && computerGuess<2/3){
+        computerGuess = 'Paper';
+      }else if(computerGuess>=2/3 && computerGuess <1){
+        computerGuess = 'Scissor';
+      }
+      return computerGuess;
+    }
+  </script>
+</body>
+</html>

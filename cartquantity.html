@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Variables</title>
+  <style>
+    .btn{
+      background-color: blue;
+      color: white;
+      padding: 20px 40px;
+      font-size: 20px;
+      font-weight: 700;
+      border-radius: 5px;
+    }
+  </style>
+</head>
+<body>
+  <button onclick="
+    console.log(`Cart Quantity : ${quantity}`);
+    " class="btn">Show Quantity</button>
+    <button onclick="
+    quantity = quantity+1;
+    console.log(`Cart Quantity : ${quantity}`);
+    " class="btn">Add to Cart</button>
+    <button onclick="
+    quantity = quantity+2;
+    console.log(`Cart Quantity : ${quantity}`);
+    " class="btn">+2</button>
+    <button onclick="
+    quantity=quantity+3;
+    console.log(`Cart Quantity : ${quantity}`);
+    " class="btn">+3</button>
+    <button onclick="
+    console.log('Cart is reset..');
+    quantity = 0;
+    console.log(`Cart Quantity : ${quantity}`);
+    " class="btn">Reset Cart</button>
+    <script>
+      let quantity = 0;
+    </script>
+</body>
+</html>

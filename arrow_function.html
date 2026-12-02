@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Arrow Functions</title>
+</head>
+<body>
+  <h1>Arrow Functions</h1>
+  <button class="btn" onclick="">Click</button>
+  <div class="hello"></div>
+</body>
+<script>
+  const buttonElement = document.body.querySelector(".btn");
+  const val ="";
+  const event1=()=>{
+       console.log(val);
+  }
+   buttonElement.addEventListener('click',event1);
+   const hello = document.querySelector(".hello");
+  buttonElement.removeEventListener('click',event1);
+  buttonElement.addEventListener('click',()=>{
+    console.log("Hello");
+  })
+</script>
+</html>

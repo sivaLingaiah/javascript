@@ -1,0 +1,14 @@
+.js-btn{
+  background-color: green;
+  color: white;
+  border: 3px solid black;
+}
+.js-delet{
+  background-color: darkred;
+  color: white;
+  border: none;
+  font-size: 15px;
+  cursor: pointer;
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
